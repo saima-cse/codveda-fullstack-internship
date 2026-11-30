@@ -142,4 +142,21 @@ See `server/.env.example`. Never commit your real `.env` file.
   - Environment variables: `DATABASE_URL`, `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `NODE_ENV=production`, `NODE_VERSION`
 
 ## Screenshots
-(see below)
+## Screenshots
+
+### Public pages
+![Landing page](screenshots/landing.jpeg)
+![Login page](screenshots/login.jpeg)
+
+### Admin
+![Admin dashboard](screenshots/dashboard-admin.jpeg)
+![Products with the three-dot menu](screenshots/products-admin.jpeg)
+![Categories](screenshots/categories.jpeg)
+![Low stock](screenshots/low-stock.jpeg)
+![Reports](screenshots/reports.jpeg)
+
+### Regular user (read-only)
+![Products as a user](screenshots/products-user.jpeg)
+
+### Real-time (Socket.io)
+![Team chat](screenshots/team-chat.jpeg)
